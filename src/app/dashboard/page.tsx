@@ -1,5 +1,6 @@
-const DashboardPage = () => {
-  return <div>DashboardPage</div>;
-};
+import DashboardPage from "@/modules/presentation/dashboard/dashboard-page";
 
-export default DashboardPage;
+const DashboardPageMain = () => {
+  return <DashboardPage />;
+};
+export default DashboardPageMain;

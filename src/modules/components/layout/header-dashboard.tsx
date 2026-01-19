@@ -19,9 +19,7 @@ const HeaderDashboard = async () => {
           {session && (
             <div>
               <span className="text-muted-foreground text-xs">Signed as: </span>
-              <Badge variant="default">
-                {session?.user?.role?.toUpperCase()}
-              </Badge>
+              <Badge variant="default">{session?.user?.name}</Badge>
             </div>
           )}
           <DarkMode />
