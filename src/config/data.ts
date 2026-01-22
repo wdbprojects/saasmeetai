@@ -1,12 +1,5 @@
 import { routes } from "@/config/routes";
-import {
-  Bot,
-  Gauge,
-  ImageUp,
-  LifeBuoy,
-  Settings2,
-  SquareTerminal,
-} from "lucide-react";
+import { BotIcon, Gauge, StarIcon, VideoIcon } from "lucide-react";
 
 export const sidebarData = {
   navMain: [
@@ -21,29 +14,15 @@ export const sidebarData = {
           url: routes.dashboard,
           icon: Gauge,
         },
-        { id: 2, title: "Rendering", url: "#", icon: Settings2 },
-        { id: 3, title: "Optimizing", url: "#", icon: ImageUp },
+        { id: 2, title: "Meetings", url: routes.meetings, icon: VideoIcon },
+        { id: 3, title: "Agents", url: routes.agents, icon: BotIcon },
       ],
     },
     {
       id: 2,
-      title: "Getting Continued",
+      title: "Become Premium",
       url: "#",
-      items: [
-        { id: 1, title: "Data Fetching", url: "#", icon: LifeBuoy },
-        { id: 2, title: "Rendering", url: "#", icon: Settings2 },
-        { id: 3, title: "Optimizing", url: "#", icon: ImageUp },
-      ],
-    },
-    {
-      id: 3,
-      title: "Getting Finished",
-      url: "#",
-      items: [
-        { id: 1, title: "Data Fetching", url: "#", icon: SquareTerminal },
-        { id: 2, title: "Rendering", url: "#", icon: Settings2 },
-        { id: 3, title: "Optimizing", url: "#", icon: Bot },
-      ],
+      items: [{ id: 1, title: "Upgrade", url: routes.upgrade, icon: StarIcon }],
     },
   ],
   user: {

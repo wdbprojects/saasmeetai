@@ -35,7 +35,7 @@ const NavMain = () => {
                       >
                         <Link
                           href={link.url}
-                          className="flex h-8 w-full items-center justify-start"
+                          className="z-100 flex h-8 w-full items-center justify-start"
                         >
                           <div className="flex items-center justify-start gap-2">
                             {link.icon && <link.icon />}
