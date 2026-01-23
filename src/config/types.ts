@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { Dispatch, ReactNode, SetStateAction } from "react";
 import { User as AuthUser } from "better-auth";
 
 export type LayoutPropsMain = {
@@ -7,4 +7,9 @@ export type LayoutPropsMain = {
 
 export interface ISidebarProps {
   user: AuthUser | null | undefined;
+}
+
+export interface ISearchCommandProps {
+  open: boolean;
+  setOpen: Dispatch<SetStateAction<boolean>>;
 }
