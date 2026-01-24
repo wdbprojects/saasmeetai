@@ -1,6 +1,7 @@
-import DarkMode from "@/components/shared/dark-mode";
 import { Button } from "@/components/ui/button";
 import { routes } from "@/config/routes";
+import TestingTRPCClient from "@/modules/components/home/testing-trpc-client";
+import TestingTRPCServer from "@/modules/components/home/testing-trpc-server";
 import Link from "next/link";
 
 const HomePage = () => {
@@ -14,6 +15,11 @@ const HomePage = () => {
       <Button variant="outline" size="sm">
         <Link href={routes.dashboard}>Dashboard</Link>
       </Button>
+      <hr className="my-4" />
+      <div className="grid grid-cols-2 gap-4 p-2">
+        <TestingTRPCServer />
+        <TestingTRPCClient />
+      </div>
     </div>
   );
 };
