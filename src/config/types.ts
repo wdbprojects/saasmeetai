@@ -13,3 +13,8 @@ export interface ISearchCommandProps {
   open: boolean;
   setOpen: Dispatch<SetStateAction<boolean>>;
 }
+
+export interface ILoadingStateProps {
+  title: string;
+  description: string;
+}
