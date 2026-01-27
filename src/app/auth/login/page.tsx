@@ -1,12 +1,8 @@
 import LoginPage from "@/modules/presentation/auth/login-page";
-import { routes } from "@/config/routes";
-import { auth } from "@/lib/auth";
-import { headers } from "next/headers";
-import { redirect } from "next/navigation";
+import { requireUnauth } from "@/lib/auth-utils";
 
 const LoginPageMain = async () => {
-  const session = await auth.api.getSession({ headers: await headers() });
-  if (session) redirect(routes.home);
+  await requireUnauth();
   return <LoginPage />;
 };
 

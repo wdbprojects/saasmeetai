@@ -1,7 +1,8 @@
+import DashboardAgentsPage from "@/modules/presentation/dashboard/dashboard-agents-page";
 import React from "react";
 
-const AgentsDashboardPageMain = () => {
-  return <div>AgentsDashboardPageMain</div>;
+const DashboardAgentsMain = () => {
+  return <DashboardAgentsPage />;
 };
 
-export default AgentsDashboardPageMain;
+export default DashboardAgentsMain;

@@ -1,12 +1,8 @@
-import { routes } from "@/config/routes";
-import { auth } from "@/lib/auth";
+import { requireAuth } from "@/lib/auth-utils";
 import DashboardPage from "@/modules/presentation/dashboard/dashboard-page";
-import { headers } from "next/headers";
-import { redirect } from "next/navigation";
 
 const DashboardPageMain = async () => {
-  const session = await auth.api.getSession({ headers: await headers() });
-  if (!session) redirect(routes.login);
+  await requireAuth();
   return <DashboardPage />;
 };
 export default DashboardPageMain;

@@ -7,6 +7,7 @@ import {
   index,
   uniqueIndex,
 } from "drizzle-orm/pg-core";
+import { agent } from "@/drizzle/schemas/agent-schema";
 
 export const user = pgTable("users", {
   id: text("id").primaryKey(),
@@ -140,6 +141,7 @@ export const userRelations = relations(user, ({ many }) => ({
   accounts: many(account),
   members: many(member),
   invitations: many(invitation),
+  agents: many(agent),
 }));
 
 export const sessionRelations = relations(session, ({ one }) => ({
